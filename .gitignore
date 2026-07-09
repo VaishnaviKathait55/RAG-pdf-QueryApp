@@ -1,0 +1,40 @@
+# Environment variables (API keys - never commit these)
+.env
+
+# Virtual environment
+venv/
+env/
+ENV/
+
+# Python cache
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Chroma vector database (regenerated from PDFs, don't commit binary DB files)
+chroma/
+
+# PDF data (optional - see note below)
+data/*.pdf
+
+# Jupyter checkpoints (if you use notebooks)
+.ipynb_checkpoints/
+
+# IDE / editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Build artifacts
+build/
+dist/
+*.egg-info/
+
+# Logs
+*.log
